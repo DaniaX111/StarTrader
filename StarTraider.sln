@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StarTraider", "StarTraider.csproj", "{ADD42402-2E82-40A4-9007-C2DB4D81DDB4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ADD42402-2E82-40A4-9007-C2DB4D81DDB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADD42402-2E82-40A4-9007-C2DB4D81DDB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADD42402-2E82-40A4-9007-C2DB4D81DDB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADD42402-2E82-40A4-9007-C2DB4D81DDB4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
