@@ -1,5 +1,19 @@
+# Build folders
 bin/
 obj/
-/packages/
+
+# IDE и кэш
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 riderModule.iml
 /_ReSharper.Caches/
+.vs/
+
+# Пакеты
+/packages/
+
+# Секреты
+.env
+*.db
