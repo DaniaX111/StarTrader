@@ -5,6 +5,7 @@ using DotNetEnv;
 
 namespace StarTraider.Bot;
 
+/*Подключение к боту*/
 public static class BotInitializer
 {
     public static TelegramBotClient BotClient = null!;
@@ -13,15 +14,18 @@ public static class BotInitializer
     {
         // Загружаем переменные из .env
         Env.Load();
-
+        
+        // Получение токена из .env
         string? token = Environment.GetEnvironmentVariable("BOT_TOKEN");
-
+        
+        // Проверка токена
         if (string.IsNullOrEmpty(token))
         {
             Console.WriteLine("❌ Ошибка: BOT_TOKEN не найден в .env");
             return;
         }
-
+        
+        // Создание объекта клиента
         BotClient = new TelegramBotClient(token);
 
         var receiverOptions = new ReceiverOptions
@@ -34,7 +38,8 @@ public static class BotInitializer
             BotHandlers.HandleErrorAsync,
             receiverOptions
         );
-
+        
+        // Получение username
         var me = await BotClient.GetMe();
         Console.WriteLine($"✅ Бот @{me.Username} запущен!");
     }

@@ -4,6 +4,7 @@ using StarTraider.Models;
 
 namespace StarTraider.Data;
 
+/*Работа с сущностью пользователя*/
 public class UserRepository
 {
     public void EnsureUser(long chatId, string username)
@@ -15,7 +16,7 @@ public class UserRepository
         if (user == null)
         {
             db.Execute("INSERT INTO Users (ChatId, Username, Stars) VALUES (@ChatId, @Username, @Stars)",
-                new { ChatId = chatId, Username = username, Stars = 10 });
+                new { ChatId = chatId, Username = username, Stars = 100 });
         }
     }
 

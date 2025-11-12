@@ -2,6 +2,7 @@ using Microsoft.Data.Sqlite;
 
 namespace StarTraider.Data;
 
+/*Класс для работы с базой данных*/
 public static class Database
 {
     private const string FileName = "stars.db";

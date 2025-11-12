@@ -17,3 +17,4 @@ riderModule.iml
 # Секреты
 .env
 *.db
+stars.db
